@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liquid Dial Control</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg style="position: absolute; width: 0; height: 0;">
+        <defs>
+        <filter id="liquid-goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -8" result="goo" />
+        <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+        </filter>
+        </defs>
+    </svg>
+      <div class="slider-wrap" id="slider">
+        <div class="track"></div>
+        <div class="knob" id="knob"></div>
+      </div>
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
